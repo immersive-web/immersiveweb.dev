@@ -469,6 +469,8 @@ These four are only a small sample of a much larger ecosystem—many other libra
 
 Check out the community maintained [Awesome WebXR](https://github.com/msub2/awesome-webxr) repo for more options. If you would rather work with the WebXR Device API directly, the [WebXR Samples](https://immersive-web.github.io/webxr-samples/) page demonstrates direct API usage, while the [WebXR explainer](https://github.com/immersive-web/webxr/blob/main/explainer.md) covers the underlying concepts.
 
+</section>
+
 <div class="accent-bar" aria-hidden="true"></div>
 
 <section class="card" id="demo" markdown="1">
